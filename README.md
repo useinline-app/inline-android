@@ -2,7 +2,15 @@
 
 Shows your waiting room in your app while there is a line, and lets people through when there isn't. Android 7 and newer, no other libraries.
 
-> Not published yet. For now, copy the `inline` module into your project.
+## Install it
+
+It is on Maven Central. In your app's `build.gradle.kts`:
+
+```kotlin
+dependencies {
+    implementation("app.useinline:inline:0.1.0")
+}
+```
 
 ## Use it
 
