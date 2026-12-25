@@ -1,0 +1,4 @@
+<resources>
+    <!-- For screen readers. An app can replace or translate it by defining the same name. -->
+    <string name="inline_close">Close</string>
+</resources>
